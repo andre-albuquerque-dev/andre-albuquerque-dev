@@ -60,7 +60,7 @@ I'm currently expanding from QA into full development SDET — this profile docu
 
 | Project | What it demonstrates | Status |
 |---|---|---|
-| ![`playwright-ci-suite`](https://github.com/andre-albuquerque-dev/playwright-ci-suite) | UI automation, Page Objects, GitHub Actions CI | ✅ |
+| ![playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite) | UI automation, Page Objects, GitHub Actions CI | ✅ |
 | `api-sql-test-suite` | REST/GraphQL validation + SQL data integrity checks | 🔜 |
 | `llm-eval-harness` | AI/LLM evaluation — hallucination, tone, instruction-following | 🔜 |
 | `docker-cloud-pipeline` | Dockerized app + cloud deploy pipeline | 🔜 |
