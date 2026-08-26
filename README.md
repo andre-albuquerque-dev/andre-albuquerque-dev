@@ -74,8 +74,8 @@ I'm currently expanding from QA into full development SDET — this profile docu
 
 <div align="center">
 
-![André's GitHub stats](https://github-readme-stats.vercel.app/api?username=andre-albuquerque-dev&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andre-albuquerque-dev&layout=compact&theme=tokyonight&hide_border=true)
+![André's GitHub stats](https://github-readme-stats-a32s01ha3-andre-albuquerque-dev.vercel.app/api?username=andre-albuquerque-dev&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats-a32s01ha3-andre-albuquerque-dev.vercel.app/api/top-langs/?username=andre-albuquerque-dev&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
