@@ -83,7 +83,7 @@ I'm currently expanding from QA into full development SDET — this profile docu
 
 ## 📬 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/andrealbuquerquee)
+[![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-albuquerquee/)
 [![Email](https://img.shields.io/badge/-Send%20an%20email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
 
 <div align="center">
