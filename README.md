@@ -56,27 +56,20 @@ I'm currently expanding from QA into full development SDET — this profile docu
 
 ## 🚀 Featured Projects
 
-> Pin your top 4-6 repos here once ready via **Customize your pins** on your profile. Suggested order below — update as you ship.
-
 | Project | What it demonstrates | Status |
 |---|---|---|
-| [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite) | UI automation, Page Objects, GitHub Actions CI | ✅ |
-| `api-sql-test-suite` | REST/GraphQL validation + SQL data integrity checks | 🔜 |
-| `llm-eval-harness` | AI/LLM evaluation — hallucination, tone, instruction-following | 🔜 |
-| `docker-cloud-pipeline` | Dockerized app + cloud deploy pipeline | 🔜 |
-| `k6-performance-tests` | Load testing with threshold-based reporting | 🔜 |
-
-*(Replace `🔜` with the repo link and a ✅ once each one is live with CI passing.)*
+| [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite) | UI automation, Page Objects, GitHub Actions CI | ✅ Available |
+| `api-sql-test-suite` | REST/GraphQL validation + SQL data integrity checks | 🚧 In progress |
+| `llm-eval-harness` | AI/LLM evaluation — hallucination, tone, instruction-following | 🚧 In progress |
+| `docker-cloud-pipeline` | Dockerized app + cloud deploy pipeline | 🚧 In progress |
+| `k6-performance-tests` | Load testing with threshold-based reporting | 🚧 In progress |
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-
-![André's GitHub stats](https://github-readme-stats-ten-sigma-40.vercel.app/api?username=andre-albuquerque-dev&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats-ten-sigma-40.vercel.app/api/top-langs/?username=andre-albuquerque-dev&layout=compact&theme=tokyonight&hide_border=true)
-
+<img height="95" alt="André's GitHub stats" src="https://github-readme-stats-ten-sigma-40.vercel.app/api?username=andre-albuquerque-dev&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,prs,issues,contribs&hide_rank=true" />
 </div>
 
 ---
