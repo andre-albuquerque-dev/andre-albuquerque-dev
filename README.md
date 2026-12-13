@@ -18,7 +18,7 @@
 
 SDET with 4+ years in enterprise web applications. I don't just write tests: I build the automation, tooling and pipeline integrations that let engineering teams ship with confidence, and I coordinate a QA team from test estimation to delivery.
 
-Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outsourced portfolio** Manual + Autmated tests.
+Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outsourced portfolio** · Manual + Automated tests.
 
 - 🌎 English C1 (Advanced) · Portuguese (Native) · Spanish (Basic)
 
