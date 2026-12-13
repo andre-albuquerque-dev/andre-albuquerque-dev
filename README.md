@@ -89,6 +89,13 @@ Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outs
 
 End-to-end UI test suite in **Playwright + TypeScript** following the Page Object Model: 12 happy-path and negative test cases across login, inventory, cart and checkout, running cross-browser (Chromium + Firefox) on **GitHub Actions** on every push, with the HTML report published as a build artifact.
 
+<a href="https://github.com/andre-albuquerque-dev/playwright-ci-suite">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-dark.png">
+    <img width="700" alt="Playwright HTML report from a GitHub Actions run: 24 of 24 tests passed on Chromium and Firefox, 0 flaky" src="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-light.png">
+  </picture>
+</a>
+
 **Next up:** API + SQL data-integrity suite · LLM evaluation harness · performance tests in CI · Dockerized deploy pipeline
 
 ---
@@ -104,11 +111,6 @@ Coordeno um time de qualidade: estimativa de testes, planos de teste, criação 
 </details>
 
 ---
-
-## 📬 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-albuquerquee/)
-[![Email](https://img.shields.io/badge/-Send%20an%20email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
 
 <div align="center">
 <sub>Quality mindset, engineering toolbox.</sub>
