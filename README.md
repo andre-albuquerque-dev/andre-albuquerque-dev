@@ -20,7 +20,6 @@ SDET with 4+ years in enterprise web applications. I don't just write tests: I b
 
 Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outsourced portfolio**.
 
-- 💼 Open to **SDET, QA Automation Engineer, Quality Engineer and QA Lead** roles, remote
 - 🌎 English C1 (Advanced) · Portuguese (Native) · Spanish (Basic)
 
 ---
@@ -102,8 +101,6 @@ End-to-end UI test suite in **Playwright + TypeScript** following the Page Objec
 
 Coordeno um time de qualidade: estimativa de testes, planos de teste, criação e distribuição de demandas, acompanhamento das entregas e apresentação de funcionalidades.
 
-Aberto a oportunidades como **SDET, QA Automation, Engenheiro de Qualidade e Líder de QA**, em modelo remoto.
-
 </details>
 
 ---
@@ -114,5 +111,5 @@ Aberto a oportunidades como **SDET, QA Automation, Engenheiro de Qualidade e Lí
 [![Email](https://img.shields.io/badge/-Send%20an%20email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
 
 <div align="center">
-<sub>Quality mindset, engineering toolbox. Open to SDET · QA Automation · QA Lead opportunities.</sub>
+<sub>Quality mindset, engineering toolbox.</sub>
 </div>
