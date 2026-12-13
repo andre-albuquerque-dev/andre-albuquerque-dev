@@ -2,9 +2,9 @@
 
 # Hi, I'm André Albuquerque 👋
 
-### SDET & QA Lead · Test Automation · Quality Engineering
+### SDET & QA Lead · Quality Engineering · Developer Tooling · AI Agents
 
-**Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD · AI-Augmented QA**
+**Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD · Multi-Agent AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-albuquerquee/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
@@ -16,7 +16,7 @@
 
 ## 🧭 About me
 
-SDET with 4+ years in enterprise web applications. I don't just write tests: I build the automation, tooling and pipeline integrations that let engineering teams ship with confidence, and I coordinate a QA team from test estimation to delivery.
+SDET with 4+ years in enterprise web applications. Quality is my specialty, and code is how I deliver it: I write test frameworks, internal tools and AI agent workflows in TypeScript, JavaScript and Python. When I spot a bottleneck in the team's workflow, I propose a technical solution and build it. I also coordinate a QA team from test estimation to delivery.
 
 Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outsourced portfolio** · Manual + Automated tests.
 
@@ -39,14 +39,14 @@ Results delivered with my QA team on enterprise web apps:
 ## 🧪 What I do
 
 - **Test automation:** UI end-to-end suites with **Playwright** and **Cypress** in **TypeScript/JavaScript**, plus **Python**; Page Object Model, manual and exploratory testing where automation doesn't pay off
+- **Engineering tooling:** I propose and build internal tools for the engineering team: environment simulation (test accounts and virtual devices on demand), defect-triage scripts, and reproduction tools that set up the environment and open the app on the exact screen where the bug shows up, so engineers start debugging instead of configuring
+- **AI agents & AI-augmented QA:** I configure AI agents and multi-agent tools, with skills that streamline LLM usage and reduce token consumption, and use LLMs (ChatGPT, GitHub Copilot, Claude) to draft test plans, generate test cases and test data and debug flaky tests
 - **API & contract testing:** **REST** and **GraphQL** validation, API contract checks in **Postman**, front-end and back-end validation with internal tools
 - **Performance testing:** load and stress tests with **JMeter**
 - **CI/CD & containers:** **YAML** pipeline configs that run test suites in pre-configured **Docker** images on CI agents (**Azure DevOps**), so suites run on every pipeline execution
 - **Feature flags:** testing flag variations with **LaunchDarkly** and config-driven flags (app settings in code)
 - **Analytics & observability:** validating analytics events (**GA4**) and observability data
 - **UI quality:** pixel-perfect validation against **Figma** designs
-- **Engineering tooling:** environment simulation (test accounts and virtual devices on demand), defect-triage scripts, and reproduction tools that set up the environment and open the app on the exact screen where the bug shows up, so engineers start debugging instead of configuring
-- **AI-augmented QA:** LLMs (ChatGPT, GitHub Copilot, Claude) to draft test plans, generate test cases and test data and debug flaky tests; AI agent and skill integrations that streamline LLM usage and reduce token consumption
 
 ## 🧭 QA leadership
 
@@ -118,6 +118,8 @@ End-to-end UI test suite in **Playwright + TypeScript** following the Page Objec
 <br>
 
 **SDET e Líder de QA** com mais de 4 anos em aplicações web corporativas. Automação de testes com Playwright, Cypress, TypeScript e Python; testes de API e de contrato (Postman, REST, GraphQL); testes de performance com JMeter; CI/CD com Docker, YAML e Azure DevOps; feature flags (LaunchDarkly); validação pixel perfect com Figma; analytics e observabilidade; ferramentas de triagem e reprodução de defeitos; e QA com IA (LLMs, agentes e skills).
+
+Além de testar, programo: crio ferramentas internas para o time de engenharia, configuro agentes de IA e ferramentas multiagentes, e proponho soluções técnicas quando encontro um gargalo no fluxo do time.
 
 **Resultados com o time:** 60% menos tempo de teste; suíte E2E de 40 testes falhando para 2 a 4 falhas recorrentes; preparação de ambiente de 10–20 para 3–4 minutos, com uma ferramenta de simulação que criei; monitoramento shift-left diário dos ambientes de desenvolvimento e teste; e até 40% menos tempo de manutenção da suíte com IA.
 
