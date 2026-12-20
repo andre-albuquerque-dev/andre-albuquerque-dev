@@ -96,7 +96,7 @@ Results delivered with my QA team on enterprise web apps:
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 ### PrimeBox — AI & FinTech Engineering
 
@@ -111,18 +111,6 @@ A functional MVP for personal and shared expense management. AI handles intent a
 - **Developer experience:** project-specific agent skills for FinOps, Mongo isolation, privacy, financial precision, reconciliation, and human approval.
 
 Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
-### [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite)
-
-End-to-end UI test suite in **Playwright + TypeScript** following the Page Object Model: 12 happy-path and negative test cases across login, inventory, cart and checkout, running cross-browser (Chromium + Firefox) on **GitHub Actions** on every push, with the HTML report published as a build artifact.
-
-<a href="https://github.com/andre-albuquerque-dev/playwright-ci-suite">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-dark.png">
-    <img width="700" alt="Playwright HTML report from a GitHub Actions run: 24 of 24 tests passed on Chromium and Firefox, 0 flaky" src="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-light.png">
-  </picture>
-</a>
-
-**Next up:** API + SQL data-integrity suite · LLM evaluation harness · performance tests in CI · Dockerized deploy pipeline
 
 ---
 
