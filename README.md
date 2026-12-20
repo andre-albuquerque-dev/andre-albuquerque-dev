@@ -4,7 +4,7 @@
 
 ### SDET & QA Lead · AI-Driven Quality Engineering · Developer Tooling · AI Agents
 
-** Multi-Agent AI · Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD**
+** Multi-Agent AI · Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD **
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-albuquerquee/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
