@@ -96,7 +96,11 @@ Results delivered with my QA team on enterprise web apps:
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### [PrimeBox](https://github.com/andre-albuquerque-dev/primebox-showcase) · [Live app](https://primeboxapp.vercel.app/)
+
+Personal and shared finance app for planning the month, tracking paid and upcoming expenses, reviewing statement imports, and working with a financial assistant. Built with **Next.js, TypeScript, MongoDB, and Vitest**. The app and showcase are public; the application source is private.
 
 ### [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite)
 
