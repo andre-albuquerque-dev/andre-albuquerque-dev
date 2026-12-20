@@ -127,16 +127,15 @@ End-to-end UI test suite in **Playwright + TypeScript** following the Page Objec
 ---
 
 <details>
-<summary>🇧🇷 <b>Resumo em português</b></summary>
+<details>
+<summary>Additional background</summary>
 <br>
 
-**SDET e Líder de QA** com mais de 4 anos em aplicações web corporativas. Automação de testes com Playwright, Cypress, TypeScript e Python; testes de API e de contrato (Postman, REST, GraphQL); testes de performance com JMeter; CI/CD com Docker, YAML e Azure DevOps; feature flags (LaunchDarkly); validação pixel perfect com Figma; analytics e observabilidade; ferramentas de triagem e reprodução de defeitos; e QA com IA (LLMs, agentes e skills).
+**SDET and QA Lead** with 4+ years of experience in enterprise web applications. I work across Playwright, Cypress, TypeScript, Python, API and contract testing, JMeter, CI/CD, feature flags, observability, and AI-assisted engineering.
 
-Além de testar, programo: crio ferramentas internas para o time de engenharia, configuro agentes de IA e ferramentas multiagentes, e proponho soluções técnicas quando encontro um gargalo no fluxo do time.
+I build engineering tools, defect-triage and reproduction workflows, test automation, and AI agent workflows. I also lead quality planning, estimation, test strategy, delivery coordination, and defect reviews.
 
-**Resultados com o time:** 60% menos tempo de teste; suíte E2E de 40 testes falhando para 2 a 4 falhas recorrentes; preparação de ambiente de 10–20 para 3–4 minutos, com uma ferramenta de simulação que criei; monitoramento shift-left diário dos ambientes de desenvolvimento e teste; e até 40% menos tempo de manutenção da suíte com IA.
-
-Coordeno um time de qualidade: planejamento e capacity, estimativas, planos de teste, distribuição de demandas, revisão de defeitos com a gerência, refinamento de requisitos e apresentação de funcionalidades.
+**Selected team impact:** 60% less testing time; an E2E suite reduced from 40 recurring failures to 2–4; environment setup reduced from 10–20 minutes to 3–4; daily shift-left monitoring; and up to 40% less test-suite maintenance time with AI-assisted workflows.
 
 </details>
 
