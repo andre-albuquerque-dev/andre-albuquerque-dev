@@ -100,9 +100,9 @@ Results delivered with my QA team on enterprise web apps:
 
 ### PrimeBox — AI & FinTech Engineering
 
-**[Live product](https://primeboxapp.com.br/)** · [Public engineering case study](https://github.com/andre-albuquerque-dev/primebox-showcase)
+**[Live product](https://primeboxapp.com.br/)** · [Product overview](https://github.com/andre-albuquerque-dev/primebox-showcase)
 
-A deployed personal-finance application—not a chatbot prototype. I designed the system so AI handles intent and explanations while deterministic TypeScript services own financial calculations.
+A functional MVP for personal and shared expense management. AI handles intent and explanations while deterministic TypeScript services own financial calculations.
 
 - **Agentic workflows:** Vercel AI SDK + Groq, with Zod-validated server tools for scoped ledger reads and writes.
 - **Token-aware design:** atomic daily budget reservation, bounded context/output, batched actions, recorded usage, and no LLM call on dashboard load.
@@ -110,7 +110,7 @@ A deployed personal-finance application—not a chatbot prototype. I designed th
 - **Engineering judgment:** deterministic finance engine; MongoDB vector-search infrastructure is provisioned separately; MCP is not exposed to customer financial data.
 - **Developer experience:** project-specific agent skills for FinOps, Mongo isolation, privacy, financial precision, reconciliation, and human approval.
 
-Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the public case study explains what is active, configuration-dependent, and intentionally not shipped.
+Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
 ### [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite)
 
 End-to-end UI test suite in **Playwright + TypeScript** following the Page Object Model: 12 happy-path and negative test cases across login, inventory, cart and checkout, running cross-browser (Chromium + Firefox) on **GitHub Actions** on every push, with the HTML report published as a build artifact.
