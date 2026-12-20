@@ -98,32 +98,32 @@ Results delivered with my QA team on enterprise web apps:
 
 ## 🚀 Featured Project
 
-### [playwright-ci-suite](https://github.com/andre-albuquerque-dev/playwright-ci-suite)
+### PrimeBox — AI & FinTech Engineering
 
-End-to-end UI test suite in **Playwright + TypeScript** following the Page Object Model: 12 happy-path and negative test cases across login, inventory, cart and checkout, running cross-browser (Chromium + Firefox) on **GitHub Actions** on every push, with the HTML report published as a build artifact.
+**[Live product](https://primeboxapp.com.br/)** · [Product overview](https://github.com/andre-albuquerque-dev/primebox-showcase)
 
-<a href="https://github.com/andre-albuquerque-dev/playwright-ci-suite">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-dark.png">
-    <img width="700" alt="Playwright HTML report from a GitHub Actions run: 24 of 24 tests passed on Chromium and Firefox, 0 flaky" src="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-light.png">
-  </picture>
-</a>
+A functional MVP for personal and shared expense management. AI handles intent and explanations while deterministic TypeScript services own financial calculations.
 
-**Next up:** API + SQL data-integrity suite · LLM evaluation harness · performance tests in CI · Dockerized deploy pipeline
+- **Agentic workflows:** Vercel AI SDK + Groq, with Zod-validated server tools for scoped ledger reads and writes.
+- **Token-aware design:** atomic daily budget reservation, bounded context/output, batched actions, recorded usage, and no LLM call on dashboard load.
+- **Privacy & access control:** session-derived repository scope, explicit consent for AI and sharing, server-side authorization, and minimized/sanitized provider context.
+- **Engineering judgment:** deterministic finance engine; MongoDB vector-search infrastructure is provisioned separately; MCP is not exposed to customer financial data.
+- **Developer experience:** project-specific agent skills for FinOps, Mongo isolation, privacy, financial precision, reconciliation, and human approval.
+
+Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
 
 ---
 
 <details>
-<summary>🇧🇷 <b>Resumo em português</b></summary>
+<details>
+<summary>Additional background</summary>
 <br>
 
-**SDET e Líder de QA** com mais de 4 anos em aplicações web corporativas. Automação de testes com Playwright, Cypress, TypeScript e Python; testes de API e de contrato (Postman, REST, GraphQL); testes de performance com JMeter; CI/CD com Docker, YAML e Azure DevOps; feature flags (LaunchDarkly); validação pixel perfect com Figma; analytics e observabilidade; ferramentas de triagem e reprodução de defeitos; e QA com IA (LLMs, agentes e skills).
+**SDET and QA Lead** with 4+ years of experience in enterprise web applications. I work across Playwright, Cypress, TypeScript, Python, API and contract testing, JMeter, CI/CD, feature flags, observability, and AI-assisted engineering.
 
-Além de testar, programo: crio ferramentas internas para o time de engenharia, configuro agentes de IA e ferramentas multiagentes, e proponho soluções técnicas quando encontro um gargalo no fluxo do time.
+I build engineering tools, defect-triage and reproduction workflows, test automation, and AI agent workflows. I also lead quality planning, estimation, test strategy, delivery coordination, and defect reviews.
 
-**Resultados com o time:** 60% menos tempo de teste; suíte E2E de 40 testes falhando para 2 a 4 falhas recorrentes; preparação de ambiente de 10–20 para 3–4 minutos, com uma ferramenta de simulação que criei; monitoramento shift-left diário dos ambientes de desenvolvimento e teste; e até 40% menos tempo de manutenção da suíte com IA.
-
-Coordeno um time de qualidade: planejamento e capacity, estimativas, planos de teste, distribuição de demandas, revisão de defeitos com a gerência, refinamento de requisitos e apresentação de funcionalidades.
+**Selected team impact:** 60% less testing time; an E2E suite reduced from 40 recurring failures to 2–4; environment setup reduced from 10–20 minutes to 3–4; daily shift-left monitoring; and up to 40% less test-suite maintenance time with AI-assisted workflows.
 
 </details>
 
