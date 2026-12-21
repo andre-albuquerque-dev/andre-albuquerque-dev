@@ -60,6 +60,11 @@ Results delivered with my QA team on enterprise web apps:
 
 ## 🛠️ Tech Stack
 
+**AI & Agentic Engineering**
+
+- **[PrimeBox](https://github.com/andre-albuquerque-dev/primebox-showcase) · AI-assisted expense management.** Built with Next.js, TypeScript, MongoDB, and Better Auth. Vercel AI SDK and Groq power an assistant that uses Zod-validated, session-scoped tools to search and update the ledger. Financial calculations stay deterministic with `decimal.js`; consent gates, bounded tool loops, and atomic daily token reservations control model access and usage.
+- **Agentic Site Validator · AI-assisted quality engineering.** A local-first TypeScript monorepo with Fastify, React, Vite, and Vitest. A lead agent coordinates visual, responsive, DOM, console, network, and performance specialists using risk-based plans and shared evidence. Playwright captures are reused across checks, with axe-core for accessibility and Lighthouse for performance. Optional Anthropic Claude reviews plans and explains findings using on-demand skills, prompt caching, and per-role token budgets. Checks and quality scores remain deterministic without an LLM.
+
 **Testing & Automation**
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
@@ -84,10 +89,12 @@ Results delivered with my QA team on enterprise web apps:
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Product Quality & Tools**
 
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![LaunchDarkly](https://img.shields.io/badge/LaunchDarkly-405BFF?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
