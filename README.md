@@ -62,6 +62,20 @@ Results delivered with my QA team on enterprise web apps:
 
 **AI & Agentic Engineering**
 
+![Vercel AI SDK](https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=flat-square&logo=vercel&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-408AFF?style=flat-square&logo=zod&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+
+![Multi-Agent Orchestration](https://img.shields.io/badge/Multi--Agent%20Orchestration-4338CA?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-2563EB?style=flat-square)
+![Agent Skills](https://img.shields.io/badge/Agent%20Skills-6D28D9?style=flat-square)
+![Token FinOps](https://img.shields.io/badge/Token%20FinOps-047857?style=flat-square)
+![LLM Evaluations](https://img.shields.io/badge/LLM%20Evaluations-0F766E?style=flat-square)
+
+- **[PrimeBox](https://github.com/andre-albuquerque-dev/primebox-showcase) · AI for personal finance:** Built a Vercel AI SDK + Groq assistant that reads and updates the ledger through Zod-validated tools scoped to the signed-in user. The model translates intent and explains results; TypeScript and decimal.js calculate the numbers. Consent gates, bounded context, and atomic daily token reservations control data access and AI usage under concurrency. Project-specific skills guide development and review.
+- **Agentic Site Validator · AI for quality engineering:** Built a lead–specialist–judge workflow with adaptive planning and browser evidence from Playwright, Lighthouse, and axe-core. Optional Claude calls refine plans and explain findings; deterministic checks and scoring work without the model. Agents load assigned skills on demand, with prompt caching and per-role token budgets. A fixture-based eval harness compares model explanations for grounding, cost, and latency.
 
 **Testing & Automation**
 
