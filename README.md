@@ -62,8 +62,6 @@ Results delivered with my QA team on enterprise web apps:
 
 **AI & Agentic Engineering**
 
-- **[PrimeBox](https://github.com/andre-albuquerque-dev/primebox-showcase) · AI-assisted expense management.** Built with Next.js, TypeScript, MongoDB, and Better Auth. Vercel AI SDK and Groq power an assistant that uses Zod-validated, session-scoped tools to search and update the ledger. Financial calculations stay deterministic with `decimal.js`; consent gates, bounded tool loops, and atomic daily token reservations control model access and usage.
-- **Agentic Site Validator · AI-assisted quality engineering.** A local-first TypeScript monorepo with Fastify, React, Vite, and Vitest. A lead agent coordinates visual, responsive, DOM, console, network, and performance specialists using risk-based plans and shared evidence. Playwright captures are reused across checks, with axe-core for accessibility and Lighthouse for performance. Optional Anthropic Claude reviews plans and explains findings using on-demand skills, prompt caching, and per-role token budgets. Checks and quality scores remain deterministic without an LLM.
 
 **Testing & Automation**
 
