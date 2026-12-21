@@ -118,9 +118,6 @@ A functional MVP for personal and shared expense management. AI handles intent a
 Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
 
 ---
-
-<details>
-<details>
 <summary>Additional background</summary>
 <br>
 
