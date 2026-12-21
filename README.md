@@ -77,6 +77,7 @@ Results delivered with my QA team on enterprise web apps:
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-6D28D9?style=flat-square)
 ![Token FinOps](https://img.shields.io/badge/Token%20FinOps-047857?style=flat-square)
 ![LLM Evaluations](https://img.shields.io/badge/LLM%20Evaluations-0F766E?style=flat-square)
+
 **Testing & Automation**
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
@@ -132,6 +133,7 @@ A functional MVP for personal and shared expense management. AI handles intent a
 Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
 
 ---
+
 <summary>Additional background</summary>
 <br>
 
