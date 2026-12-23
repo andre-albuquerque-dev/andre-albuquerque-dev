@@ -20,6 +20,7 @@ SDET with 4+ years in enterprise web applications. Quality is my specialty, and 
 
 Currently **SDET & QA Lead at Instituto Atlântico**, working within **HP's outsourced portfolio** · Manual + Automated tests.
 
+- 🎓 BSc in Software Engineering, Universidade Federal do Ceará (UFC), 2022–2026
 - 🌎 English C1 (Advanced) · Portuguese (Native) · Spanish (Basic)
 
 ---
@@ -149,14 +150,16 @@ Page Object Model, happy-path and negative cases for login, inventory, cart and 
 ---
 
 <details>
-<summary>Additional background</summary>
+<summary>🇧🇷 <b>Resumo em português</b></summary>
 <br>
 
-**SDET and QA Lead** with 4+ years of experience in enterprise web applications. I work across Playwright, Cypress, TypeScript, Python, API and contract testing, JMeter, CI/CD, feature flags, observability, and AI-assisted engineering.
+**SDET e líder de QA** com mais de 4 anos em aplicações web corporativas. Qualidade é minha especialidade, e código é como eu a entrego: automação com Playwright, Cypress, TypeScript e Python, testes de API e de contrato, performance com JMeter e CI/CD com Docker e Azure DevOps.
 
-I build engineering tools, defect-triage and reproduction workflows, test automation, and AI agent workflows. I also lead quality planning, estimation, test strategy, delivery coordination, and defect reviews.
+Coordeno um time de QA, do planejamento e das estimativas à revisão de defeitos, e crio ferramentas internas e fluxos com agentes de IA para a engenharia.
 
-**Selected team impact:** 60% less testing time; an E2E suite reduced from 40 recurring failures to 2–4; environment setup reduced from 10–20 minutes to 3–4; daily shift-left monitoring; and up to 40% less test-suite maintenance time with AI-assisted workflows.
+**Resultados com o time:** 60% menos tempo de teste; suíte E2E de 40 testes com falhas ou alertas para 2 a 4; preparação de ambiente de 10–20 para 3–4 minutos; e até 40% menos tempo de manutenção da suíte com IA.
+
+**Formação:** Bacharelado em Engenharia de Software, Universidade Federal do Ceará (UFC).
 
 </details>
 
