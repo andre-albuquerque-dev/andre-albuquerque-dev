@@ -4,7 +4,7 @@
 
 ### SDET & QA Lead · AI-Driven Quality Engineering · Developer Tooling · AI Agents
 
-** Multi-Agent AI · Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD **
+**Multi-Agent AI · Playwright · Cypress · TypeScript · Python · API & Contract Testing · JMeter · CI/CD**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-albuquerquee/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andre.albuquerque.dev@gmail.com)
@@ -107,7 +107,6 @@ Results delivered with my QA team on enterprise web apps:
 
 **Product Quality & Tools**
 
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![LaunchDarkly](https://img.shields.io/badge/LaunchDarkly-405BFF?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
@@ -116,24 +115,40 @@ Results delivered with my QA team on enterprise web apps:
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Projects
 
-### PrimeBox — AI & FinTech Engineering
+### PrimeBox · spending tracker for one person or a couple
 
-**[Live product](https://primeboxapp.com.br/)** · [Product overview](https://github.com/andre-albuquerque-dev/primebox-showcase)
+<a href="https://github.com/andre-albuquerque-dev/primebox-showcase"><img src="https://raw.githubusercontent.com/andre-albuquerque-dev/primebox-showcase/main/images/computador.png" alt="PrimeBox dashboard with made-up data: the month as a box split by person and category" width="700"></a>
 
-A functional MVP for personal and shared expense management. AI handles intent and explanations while deterministic TypeScript services own financial calculations.
+A live product: shared finances with consent-based views, file import with review, and an assistant that answers from your own numbers. Code does the arithmetic, and a model is called only when the app cannot answer by itself.
 
-- **Agentic workflows:** Vercel AI SDK + Groq, with Zod-validated server tools for scoped ledger reads and writes.
-- **Token-aware design:** atomic daily budget reservation, bounded context/output, batched actions, recorded usage, and no LLM call on dashboard load.
-- **Privacy & access control:** session-derived repository scope, explicit consent for AI and sharing, server-side authorization, and minimized/sanitized provider context.
-- **Engineering judgment:** deterministic finance engine; MongoDB vector-search infrastructure is provisioned separately; MCP is not exposed to customer financial data.
-- **Developer experience:** project-specific agent skills for FinOps, Mongo isolation, privacy, financial precision, reconciliation, and human approval.
+**Next.js · TypeScript · MongoDB · Vercel AI SDK · Groq** · [Live app](https://www.primeboxapp.com.br) · [Overview](https://github.com/andre-albuquerque-dev/primebox-showcase) (source is private)
 
-Built with **Next.js, TypeScript, MongoDB, Better Auth, decimal.js, Vitest, and Trigger.dev**. The application source remains private; the product overview describes the architecture and its deployment boundaries.
+### Agentic Site Validator · a team of agents that grades any web page
+
+<a href="https://github.com/andre-albuquerque-dev/agentic-site-validator"><img src="https://raw.githubusercontent.com/andre-albuquerque-dev/agentic-site-validator/main/docs/images/report.png" alt="Report card with a design grade and a technical grade" width="700"></a>
+
+A lead agent plans, six specialists test design, accessibility, errors, network, security and speed, and a judge closes two grades from A to F. Runs locally, with no AI cost by default.
+
+**TypeScript · Playwright · multi-agent** · [Repository](https://github.com/andre-albuquerque-dev/agentic-site-validator)
+
+### Playwright CI Suite · end-to-end tests with CI
+
+<a href="https://github.com/andre-albuquerque-dev/playwright-ci-suite">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-dark.png">
+    <img width="700" alt="Playwright HTML report: 24 of 24 tests passed on Chromium and Firefox" src="https://raw.githubusercontent.com/andre-albuquerque-dev/playwright-ci-suite/main/docs/report-light.png">
+  </picture>
+</a>
+
+Page Object Model, happy-path and negative cases for login, inventory, cart and checkout, cross-browser on GitHub Actions on every push.
+
+**Playwright · TypeScript · GitHub Actions** · [Repository](https://github.com/andre-albuquerque-dev/playwright-ci-suite)
 
 ---
 
+<details>
 <summary>Additional background</summary>
 <br>
 
